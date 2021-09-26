@@ -20,15 +20,9 @@ When any of these three options are checked, settings from the Bookmark being ed
 **Settings that will be copied:**
 
 - The size of the Visual Element and Name
-- The Visual Element Alignment to a Bookmark corner or centre
 - The Horizontal offset, Vertical offset and Rotation of the Visual Element and Name
 - The stacking order and direction of the Visual Element and Name
 - The Gutter space between the Visual Element and Name
-
-**Settings that will NOT be copied:**
-
-- Bookmark Wide tile
-- Bookmark Tall tile
 
 # Apply Theme to other Bookmarks
 
@@ -36,9 +30,6 @@ When any of these three options are checked, settings from the Bookmark being ed
 
 - The Custom Colour
 - The Custom Accent
-- The Opacity of the Bookmark Colour
-- The Bookmark Border
-- The Visual Element shadow
 
 **Settings that will NOT be copied:**
 
