@@ -8,9 +8,9 @@ Use ![Settings](image/settings.svg) `Menu` > `Data` > `Restore` > `Import from f
 
 `Bookmarks`, `Theme` or `Settings` of a hexagonTab setup can be restored from a backup JSON file.
 
--  Selecting `Bookmarks` will import the user added bookmarks which will keep any custom Colours, Accents and Borders each may have.
+-  Selecting `Bookmarks` will import the user added bookmarks which will keep any custom Colours and Accents each may have.
 -  Selecting `Theme` will import the Colour, Accent, Fonts, Background and any saved Custom Themes.
--  Selecting `Settings` will import the Layout size and position, Header area size, Bookmark area size and other user settings.
+-  Selecting `Settings` will import the hexagon Grid column, perspective and position, Bookmark hover and shadow, and other user settings.
 
 After selecting which parts of the backup JSON file to restore click `Import` to complete the process.
 
